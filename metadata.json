@@ -1,0 +1,6 @@
+{
+  "name": "HaxScripts",
+  "description": "The premier directory for verified Roblox scripts, hubs, and executors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
